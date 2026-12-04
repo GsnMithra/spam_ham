@@ -1,4 +1,7 @@
-# spam_ham
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Spam/Ham: SMS spam detection with TF-IDF features and Naive Bayes." src=".github/readme/hero-light.svg">
+</picture>
 
 SMS spam detection with scikit-learn on the SMS Spam Collection dataset (`spam.csv`).
 
